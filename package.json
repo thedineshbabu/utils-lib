@@ -1,0 +1,11 @@
+{
+  "name": "utils-lib",
+  "version": "1.0.0",
+  "description": "Sample utility library for agent-board testing",
+  "type": "module",
+  "scripts": {
+    "test": "node --test src/**/*.test.js"
+  },
+  "keywords": [],
+  "license": "MIT"
+}
